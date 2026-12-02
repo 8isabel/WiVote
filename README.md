@@ -12,3 +12,5 @@ Een website waarop jongeren kunnen stemmen op hun favoriete dingen, zoals eten, 
 ## Team
 
 Tobias vd Ende & Isabel de Heer
+
+github flow
